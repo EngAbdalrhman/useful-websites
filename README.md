@@ -53,6 +53,7 @@
 - **[QuillBot](https://quillbot.com/)** - AI paraphrasing and writing assistant.
 - **[Copy.ai](https://www.copy.ai/)** - AI tool for generating marketing copy.
 - **[Synthesia](https://www.synthesia.io/)** - AI video creation platform.
+- **[LobbyClip](https://www.lobbyclip.com/)** - Two-photo hotel-lobby duo videos; free photo-layout previews and paid MP4 generation.
 - **[Tome](https://beta.tome.app/)** - AI-powered presentation tool.
 - **[TutorAI](https://tutorai.me/)** - AI-driven learning assistant.
 - **[Jenni.ai](https://jenni.ai/)** - AI writing assistant.
