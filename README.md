@@ -90,6 +90,7 @@
 - **[Wonder Dynamics](https://wonderdynamics.com/)** - AI animation and VFX tool.
 - **[TheB.AI Chatbot](https://theb.ai/)** - AI chatbot interface.
 - **[MakeTAFI](https://maketafi.com/)** - AI task automation (needs clarification).
+- **[Health Vietnam](https://github.com/healthvietnam/healthvietnam.com)** - Free multilingual health reference with 60 browser-private clinical tools, 52 quiz methodologies, 134,700+ Vietnam BHYT facilities, and zero-auth Remote MCP (Zero-PHI).
 
 
 
