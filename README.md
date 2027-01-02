@@ -54,6 +54,7 @@
 - **[Copy.ai](https://www.copy.ai/)** - AI tool for generating marketing copy.
 - **[Synthesia](https://www.synthesia.io/)** - AI video creation platform.
 - **[LobbyClip](https://www.lobbyclip.com/)** - Two-photo hotel-lobby duo videos; free photo-layout previews and paid MP4 generation.
+- **[GenPlenty](https://genplenty.com/image-to-video)** - Animate a still photo with a camera movement prompt and preview the credit cost before rendering.
 - **[Tome](https://beta.tome.app/)** - AI-powered presentation tool.
 - **[TutorAI](https://tutorai.me/)** - AI-driven learning assistant.
 - **[Jenni.ai](https://jenni.ai/)** - AI writing assistant.
